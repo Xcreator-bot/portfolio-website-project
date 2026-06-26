@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240" role="img" aria-label="Portfolio v1 preview">
+  <defs>
+    <linearGradient id="pf-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAFAF9"/>
+      <stop offset="100%" stop-color="#E5E7EB"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="400" height="240" rx="14" fill="url(#pf-bg)"/>
+  <rect x="0" y="0" width="400" height="32" rx="14" fill="#1E3A8A"/>
+  <circle cx="16" cy="16" r="5" fill="#FF5F56"/>
+  <circle cx="32" cy="16" r="5" fill="#FFBD2E"/>
+  <circle cx="48" cy="16" r="5" fill="#27C93F"/>
+
+  <!-- Nav -->
+  <rect x="200" y="11" width="42" height="14" rx="3" fill="#1E40AF"/>
+  <text x="221" y="21" text-anchor="middle" font-family="Inter, sans-serif" font-size="7" font-weight="600" fill="#FAFAF9">Home</text>
+
+  <rect x="248" y="11" width="42" height="14" rx="3" fill="#1E40AF"/>
+  <text x="269" y="21" text-anchor="middle" font-family="Inter, sans-serif" font-size="7" font-weight="600" fill="#FAFAF9">About</text>
+
+  <rect x="296" y="11" width="42" height="14" rx="3" fill="#1E40AF"/>
+  <text x="317" y="21" text-anchor="middle" font-family="Inter, sans-serif" font-size="7" font-weight="600" fill="#FAFAF9">Contact</text>
+
+  <!-- Hero card -->
+  <rect x="24" y="50" width="352" height="86" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="200" y="84" text-anchor="middle" font-family="Inter, sans-serif" font-size="9" fill="#DC2626">You clicked the button 😎</text>
+  <rect x="172" y="92" width="56" height="14" rx="3" fill="none" stroke="#1F2937" stroke-width="0.6"/>
+  <text x="200" y="102" text-anchor="middle" font-family="Inter, sans-serif" font-size="7" fill="#1F2937">Click to Change Text</text>
+  <text x="200" y="124" text-anchor="middle" font-family="Sora, sans-serif" font-size="11" font-weight="800" fill="#1E3A8A">I am a Future Full Stack Developer 🚀</text>
+
+  <!-- About card -->
+  <rect x="24" y="146" width="352" height="78" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="200" y="172" text-anchor="middle" font-family="Sora, sans-serif" font-size="12" font-weight="700" fill="#1F2937">About Me</text>
+  <text x="200" y="196" text-anchor="middle" font-family="Inter, sans-serif" font-size="8" fill="#4B5563">Passionate learner building full stack skills, one project at a time.</text>
+</svg>

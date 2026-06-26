@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Ammara avatar">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F3D3E"/>
+      <stop offset="50%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background circle -->
+  <circle cx="120" cy="120" r="118" fill="url(#bg)"/>
+  <circle cx="120" cy="120" r="118" fill="url(#glow)"/>
+
+  <!-- Decorative ring -->
+  <circle cx="120" cy="120" r="110" fill="none" stroke="url(#ring)" stroke-width="2" stroke-dasharray="3 6" opacity="0.6"/>
+
+  <!-- Code brackets -->
+  <text x="50" y="135" font-family="'Courier New', monospace" font-size="48" font-weight="700" fill="#FAFAF9" opacity="0.85">&lt;</text>
+  <text x="170" y="135" font-family="'Courier New', monospace" font-size="48" font-weight="700" fill="#FAFAF9" opacity="0.85">/&gt;</text>
+
+  <!-- Center initial -->
+  <text x="120" y="155" text-anchor="middle"
+        font-family="'Sora', 'Segoe UI', sans-serif"
+        font-size="92" font-weight="800"
+        fill="#FAFAF9"
+        letter-spacing="-2">A</text>
+
+  <!-- Accent dot -->
+  <circle cx="190" cy="60" r="6" fill="#F59E0B"/>
+  <circle cx="55" cy="180" r="4" fill="#10B981"/>
+  <circle cx="200" cy="195" r="3" fill="#FAFAF9" opacity="0.7"/>
+</svg>

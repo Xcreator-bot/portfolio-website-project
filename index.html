@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ammara Majeed — Full Stack Developer Intern building clean, responsive web experiences with HTML, CSS and JavaScript." />
+  <meta name="author" content="Ammara Majeed" />
+  <meta name="theme-color" content="#0F3D3E" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Ammara Majeed — Full Stack Developer Intern" />
+  <meta property="og:description" content="Building clean, responsive web experiences with HTML, CSS and JavaScript." />
+  <meta property="og:type" content="website" />
+
+  <title>Ammara Majeed — Full Stack Developer Intern</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Google Fonts: Sora (display) + Inter (body) + JetBrains Mono (code) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== PROGRESS BAR ===== -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo" aria-label="Home">
+        <span class="logo-mark">A</span>
+        <span class="logo-text">Ammara<span class="dot">.</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="grid-overlay"></div>
+      </div>
+
+      <div class="hero-inner">
+        <div class="hero-content reveal">
+          <p class="hero-eyebrow">
+            <span class="status-dot"></span>
+            Available for opportunities
+          </p>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="accent">Ammara</span>.<br />
+            I build things for the <span class="typed" id="typed"></span><span class="typed-cursor">|</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Full Stack Developer Intern at <strong>Appverse Technologies</strong> — turning ideas
+            into clean, responsive web experiences with HTML, CSS and JavaScript.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">
+              View My Work
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="assets/resume.pdf" class="btn btn-outline" download>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+              Download CV
+            </a>
+            <a href="#contact" class="btn btn-ghost">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              Contact
+            </a>
+          </div>
+
+          <div class="hero-socials" aria-label="Social links">
+            <a href="https://github.com/xcreator-bot" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.67 5.56.67 11.83c0 5.02 3.25 9.27 7.77 10.77.57.1.78-.25.78-.55v-2.13c-3.16.69-3.83-1.34-3.83-1.34-.52-1.32-1.27-1.67-1.27-1.67-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.25 3.34.96.1-.74.4-1.25.73-1.54-2.52-.29-5.18-1.26-5.18-5.61 0-1.24.44-2.26 1.17-3.05-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.15 1.16.92-.26 1.9-.39 2.88-.39.98 0 1.96.13 2.88.39 2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.79 1.17 1.81 1.17 3.05 0 4.36-2.67 5.32-5.2 5.6.41.36.78 1.06.78 2.13v3.16c0 .31.21.66.79.55 4.51-1.5 7.76-5.75 7.76-10.77C23.33 5.56 18.27.5 12 .5z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/ammara-majeed-2068a421a/" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+            </a>
+            <a href="mailto:ammaramajeed.dev@gmail.com" aria-label="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" data-delay="120">
+          <div class="code-card tilt">
+            <div class="code-card-header">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+              <span class="code-card-title">~/ammara/about.js</span>
+            </div>
+            <pre class="code-lines"><code><span class="c-key">const</span> <span class="c-var">dev</span> = {
+  <span class="c-prop">name</span>:    <span class="c-str">"Ammara Majeed"</span>,
+  <span class="c-prop">role</span>:    <span class="c-str">"Full Stack Intern"</span>,
+  <span class="c-prop">stack</span>:   [<span class="c-str">"HTML"</span>, <span class="c-str">"CSS"</span>, <span class="c-str">"JavaScript"</span>],
+  <span class="c-prop">learning</span>: <span class="c-str">"React + Node"</span>,
+  <span class="c-prop">location</span>: <span class="c-str">"Multan, PK"</span>,
+  <span class="c-prop">passion</span>: <span class="c-bool">true</span>,
+  <span class="c-prop">coffee</span>:  <span class="c-bool">true</span>,
+};</code></pre>
+            <div class="code-card-footer">
+              <span class="blink-dot"></span>
+              Building something cool...
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#stats" class="scroll-cue" aria-label="Scroll down">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ===== STATS STRIP ===== -->
+    <section class="stats" id="stats">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat reveal">
+            <span class="stat-num" data-target="3">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">Projects Shipped</span>
+          </div>
+          <div class="stat reveal" data-delay="80">
+            <span class="stat-num" data-target="2">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">Years Experience</span>
+          </div>
+          <div class="stat reveal" data-delay="160">
+            <span class="stat-num" data-target="3.56">0</span>
+            <span class="stat-label">MSc CS GPA</span>
+          </div>
+          <div class="stat reveal" data-delay="240">
+            <span class="stat-num" data-target="100">0</span><span class="stat-suffix">%</span>
+            <span class="stat-label">Learning Mode</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-eyebrow">About Me</p>
+          <h2>A little about my journey</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-photo reveal">
+            <div class="photo-frame">
+              <img src="assets/avatar.svg" alt="Ammara Majeed avatar" width="240" height="240" />
+              <div class="photo-glow"></div>
+            </div>
+            <div class="photo-card glass">
+              <div class="photo-card-row">
+                <span class="photo-card-label">Role</span>
+                <span class="photo-card-value">Full Stack Intern</span>
+              </div>
+              <div class="photo-card-row">
+                <span class="photo-card-label">Based in</span>
+                <span class="photo-card-value">Multan, Pakistan 🇵🇰</span>
+              </div>
+              <div class="photo-card-row">
+                <span class="photo-card-label">Email</span>
+                <a href="mailto:ammaramajeed.dev@gmail.com" class="photo-card-value link">ammaramajeed.dev@gmail.com</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-text reveal" data-delay="120">
+            <p class="lead">
+              I'm a developer in transition — bringing a <strong>CS Master's background</strong> and
+              years of professional SEO experience into a focused full stack path.
+            </p>
+            <p>
+              Currently interning at <strong>Appverse Technologies</strong>, I build clean,
+              responsive web interfaces with HTML, CSS and JavaScript. I'm deepening my
+              JavaScript fundamentals and growing into React and Node to become a complete
+              full stack engineer.
+            </p>
+            <p>
+              What I bring from my SEO and freelance background: a strong eye for detail,
+              user-first thinking, and the habit of shipping work that's both functional and
+              polished.
+            </p>
+
+            <ul class="about-highlights">
+              <li>
+                <span class="hl-icon">🎓</span>
+                <div>
+                  <strong>MSc Computer Science</strong>
+                  <span>Bahauddin Zakariya University · GPA 3.56</span>
+                </div>
+              </li>
+              <li>
+                <span class="hl-icon">💼</span>
+                <div>
+                  <strong>Background in SEO &amp; Digital</strong>
+                  <span>2+ years of client work, content &amp; analytics</span>
+                </div>
+              </li>
+              <li>
+                <span class="hl-icon">🚀</span>
+                <div>
+                  <strong>Currently Interning</strong>
+                  <span>Appverse Technologies — Full Stack</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="skills" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-eyebrow">Skills &amp; Tools</p>
+          <h2>What I work with</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon" data-color="emerald">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+              </div>
+              <h3>HTML5</h3>
+            </div>
+            <p>Semantic markup, accessible structure, SEO-friendly markup.</p>
+            <div class="skill-bar"><span data-level="92" style="--level:92%"></span></div>
+            <span class="skill-pct">92%</span>
+          </div>
+
+          <div class="skill-card reveal" data-delay="80">
+            <div class="skill-card-head">
+              <div class="skill-icon" data-color="teal">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 4 10 15 15 0 0 1-4 10 15 15 0 0 1-4-10 15 15 0 0 1 4-10z"/></svg>
+              </div>
+              <h3>CSS3</h3>
+            </div>
+            <p>Flexbox, Grid, animations, responsive design, design systems.</p>
+            <div class="skill-bar"><span data-level="88" style="--level:88%"></span></div>
+            <span class="skill-pct">88%</span>
+          </div>
+
+          <div class="skill-card reveal" data-delay="160">
+            <div class="skill-card-head">
+              <div class="skill-icon" data-color="amber">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <h3>JavaScript</h3>
+            </div>
+            <p>ES6+, DOM manipulation, fetch API, async/await, problem solving.</p>
+            <div class="skill-bar"><span data-level="82" style="--level:82%"></span></div>
+            <span class="skill-pct">82%</span>
+          </div>
+
+          <div class="skill-card reveal" data-delay="240">
+            <div class="skill-card-head">
+              <div class="skill-icon" data-color="violet">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2"/><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+              </div>
+              <h3>React (Learning)</h3>
+            </div>
+            <p>Components, props, state, hooks — building up to production work.</p>
+            <div class="skill-bar"><span data-level="60" style="--level:60%"></span></div>
+            <span class="skill-pct">60%</span>
+          </div>
+        </div>
+
+        <div class="tool-belt reveal" data-delay="320">
+          <p class="tool-belt-label">Also comfortable with</p>
+          <div class="tool-chips">
+            <span>Git &amp; GitHub</span>
+            <span>VS Code</span>
+            <span>Responsive Design</span>
+            <span>Figma (basics)</span>
+            <span>Chrome DevTools</span>
+            <span>npm basics</span>
+            <span>SEO fundamentals</span>
+            <span>REST APIs</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="projects" id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-eyebrow">My Work</p>
+          <h2>Featured Projects</h2>
+          <p class="section-sub">Three things I've built so far — from learning projects to something I'd happily show a client.</p>
+        </div>
+
+        <div class="projects-grid">
+
+          <article class="project-card reveal">
+            <div class="project-thumb">
+              <img src="assets/project-weather.svg" alt="Weather Forecast App screenshot" loading="lazy" />
+              <span class="project-tag">Featured</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-cat">JavaScript App</span>
+                <span class="project-status">Live</span>
+              </div>
+              <h3>Weather Forecast App</h3>
+              <p>
+                A clean, dark-themed weather dashboard. Search any city to see current conditions,
+                feels-like temperature, humidity, wind, visibility and a 5-day forecast — all
+                fetched live from a weather API.
+              </p>
+              <ul class="project-features">
+                <li>City search with debounced input</li>
+                <li>Live API fetch + async/await</li>
+                <li>Dynamic DOM rendering for forecast</li>
+                <li>Graceful error states &amp; loading</li>
+              </ul>
+              <div class="project-tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span><span>API</span>
+              </div>
+              <div class="project-links">
+                <!-- 🔁 UPDATE: Once you push the weather app to GitHub, replace WEATHER_LIVE_URL
+                     in script.js with your live demo URL. -->
+                <a href="https://github.com/xcreator-bot" target="_blank" rel="noopener" class="project-link" id="weatherLiveLink">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+                  Live Demo
+                </a>
+                <a href="https://github.com/xcreator-bot" target="_blank" rel="noopener" class="project-link">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.67 5.56.67 11.83c0 5.02 3.25 9.27 7.77 10.77.57.1.78-.25.78-.55v-2.13c-3.16.69-3.83-1.34-3.83-1.34-.52-1.32-1.27-1.67-1.27-1.67-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.25 3.34.96.1-.74.4-1.25.73-1.54-2.52-.29-5.18-1.26-5.18-5.61 0-1.24.44-2.26 1.17-3.05-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.15 1.16.92-.26 1.9-.39 2.88-.39.98 0 1.96.13 2.88.39 2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.79 1.17 1.81 1.17 3.05 0 4.36-2.67 5.32-5.2 5.6.41.36.78 1.06.78 2.13v3.16c0 .31.21.66.79.55 4.51-1.5 7.76-5.75 7.76-10.77C23.33 5.56 18.27.5 12 .5z"/></svg>
+                  Source
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-delay="100">
+            <div class="project-thumb">
+              <img src="assets/project-todo.svg" alt="Task Manager app screenshot" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-cat">Productivity</span>
+                <span class="project-status">Live</span>
+              </div>
+              <h3>Task Manager</h3>
+              <p>
+                A simple, focused to-do app — add, complete and delete tasks. Built around
+                core DOM events and array state to keep things fast and predictable.
+              </p>
+              <ul class="project-features">
+                <li>Add / complete / delete tasks</li>
+                <li>Local storage persistence</li>
+                <li>Empty-state UX</li>
+                <li>Keyboard-friendly (Enter to add)</li>
+              </ul>
+              <div class="project-tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a href="https://xcreator-bot.github.io/portfolio-website/todo.html" target="_blank" rel="noopener" class="project-link">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+                  Live Demo
+                </a>
+                <a href="https://github.com/xcreator-bot/portfolio-website" target="_blank" rel="noopener" class="project-link">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.67 5.56.67 11.83c0 5.02 3.25 9.27 7.77 10.77.57.1.78-.25.78-.55v-2.13c-3.16.69-3.83-1.34-3.83-1.34-.52-1.32-1.27-1.67-1.27-1.67-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.25 3.34.96.1-.74.4-1.25.73-1.54-2.52-.29-5.18-1.26-5.18-5.61 0-1.24.44-2.26 1.17-3.05-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.15 1.16.92-.26 1.9-.39 2.88-.39.98 0 1.96.13 2.88.39 2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.79 1.17 1.81 1.17 3.05 0 4.36-2.67 5.32-5.2 5.6.41.36.78 1.06.78 2.13v3.16c0 .31.21.66.79.55 4.51-1.5 7.76-5.75 7.76-10.77C23.33 5.56 18.27.5 12 .5z"/></svg>
+                  Source
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-delay="200">
+            <div class="project-thumb">
+              <img src="assets/project-portfolio.svg" alt="Portfolio v1 screenshot" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-cat">Personal Site</span>
+                <span class="project-status">Live</span>
+              </div>
+              <h3>Portfolio v1</h3>
+              <p>
+                My first portfolio — a simple multi-section site with a basic interactive demo.
+                It taught me the fundamentals: structure, layout, responsive nav and a touch of
+                JavaScript.
+              </p>
+              <ul class="project-features">
+                <li>Sticky navigation</li>
+                <li>DOM-driven interactive demo</li>
+                <li>Responsive layout</li>
+                <li>Hosted on GitHub Pages</li>
+              </ul>
+              <div class="project-tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a href="https://xcreator-bot.github.io/portfolio-website/" target="_blank" rel="noopener" class="project-link">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+                  Live Demo
+                </a>
+                <a href="https://github.com/xcreator-bot/portfolio-website" target="_blank" rel="noopener" class="project-link">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.67 5.56.67 11.83c0 5.02 3.25 9.27 7.77 10.77.57.1.78-.25.78-.55v-2.13c-3.16.69-3.83-1.34-3.83-1.34-.52-1.32-1.27-1.67-1.27-1.67-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.25 3.34.96.1-.74.4-1.25.73-1.54-2.52-.29-5.18-1.26-5.18-5.61 0-1.24.44-2.26 1.17-3.05-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.15 1.16.92-.26 1.9-.39 2.88-.39.98 0 1.96.13 2.88.39 2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.79 1.17 1.81 1.17 3.05 0 4.36-2.67 5.32-5.2 5.6.41.36.78 1.06.78 2.13v3.16c0 .31.21.66.79.55 4.51-1.5 7.76-5.75 7.76-10.77C23.33 5.56 18.27.5 12 .5z"/></svg>
+                  Source
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WHAT I BRING ===== -->
+    <section class="bring" id="bring">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-eyebrow">What I Bring</p>
+          <h2>How I work</h2>
+        </div>
+
+        <div class="bring-grid">
+          <div class="bring-card reveal">
+            <div class="bring-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+            </div>
+            <h3>Clean, Semantic Code</h3>
+            <p>Readable HTML, organized CSS, and JS that does one thing well — easy to maintain, easier to extend.</p>
+          </div>
+
+          <div class="bring-card reveal" data-delay="80">
+            <div class="bring-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <h3>Responsive by Default</h3>
+            <p>Mobile-first layouts that look intentional on every screen — phone, tablet, laptop, ultrawide.</p>
+          </div>
+
+          <div class="bring-card reveal" data-delay="160">
+            <div class="bring-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <h3>Fast &amp; Lightweight</h3>
+            <p>No heavy frameworks for the sake of it. Small bundles, snappy interactions, fast first paint.</p>
+          </div>
+
+          <div class="bring-card reveal" data-delay="240">
+            <div class="bring-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7L9 18l-5-5"/></svg>
+            </div>
+            <h3>User-First Mindset</h3>
+            <p>From my SEO background — every choice is justified by what makes the page clearer, faster, or friendlier.</p>
+          </div>
+
+          <div class="bring-card reveal" data-delay="320">
+            <div class="bring-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v6M12 22v-6M4.93 4.93l4.24 4.24M14.83 14.83l4.24 4.24M2 12h6M22 12h-6M4.93 19.07l4.24-4.24M14.83 9.17l4.24-4.24"/></svg>
+            </div>
+            <h3>Always Learning</h3>
+            <p>Currently deepening JavaScript, learning React &amp; Node. I treat every project as a chance to level up.</p>
+          </div>
+
+          <div class="bring-card reveal" data-delay="400">
+            <div class="bring-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <h3>Clear Communication</h3>
+            <p>I write code that teammates can read, and explain technical ideas in plain language when it matters.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== RESUME CTA ===== -->
+    <section class="resume-cta">
+      <div class="container">
+        <div class="resume-card reveal">
+          <div class="resume-card-text">
+            <p class="section-eyebrow">My resume</p>
+            <h2>Want the full picture?</h2>
+            <p>Download my CV for the complete breakdown of experience, education and skills.</p>
+          </div>
+          <a href="assets/resume.pdf" class="btn btn-primary btn-large" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+            Download Resume
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-eyebrow">Get In Touch</p>
+          <h2>Let's build something together</h2>
+          <p class="section-sub">Have a project, an opportunity, or just want to say hi? Drop a message — I read every one.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <span class="contact-label">Email</span>
+                <a href="mailto:ammaramajeed.dev@gmail.com" class="contact-value">ammaramajeed.dev@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <span class="contact-label">Location</span>
+                <span class="contact-value">Multan, Pakistan</span>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.67 5.56.67 11.83c0 5.02 3.25 9.27 7.77 10.77.57.1.78-.25.78-.55v-2.13c-3.16.69-3.83-1.34-3.83-1.34-.52-1.32-1.27-1.67-1.27-1.67-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.25 3.34.96.1-.74.4-1.25.73-1.54-2.52-.29-5.18-1.26-5.18-5.61 0-1.24.44-2.26 1.17-3.05-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.15 1.16.92-.26 1.9-.39 2.88-.39.98 0 1.96.13 2.88.39 2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.79 1.17 1.81 1.17 3.05 0 4.36-2.67 5.32-5.2 5.6.41.36.78 1.06.78 2.13v3.16c0 .31.21.66.79.55 4.51-1.5 7.76-5.75 7.76-10.77C23.33 5.56 18.27.5 12 .5z"/></svg>
+              </div>
+              <div>
+                <span class="contact-label">GitHub</span>
+                <a href="https://github.com/xcreator-bot" target="_blank" rel="noopener" class="contact-value">github.com/xcreator-bot</a>
+              </div>
+            </div>
+
+            <p class="contact-availability">
+              <span class="status-dot"></span>
+              Currently open to internship extensions and junior full stack roles.
+            </p>
+          </div>
+
+          <form class="contact-form reveal" data-delay="120" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required />
+                <span class="form-error" id="error-name"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required />
+                <span class="form-error" id="error-email"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="What's it about?" />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me a bit about what you have in mind..." required></textarea>
+              <span class="form-error" id="error-message"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <span class="btn-label">Send Message</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-mark">A</span>
+        <span class="footer-text">Ammara<span class="dot">.</span></span>
+      </div>
+      <p class="footer-copy">
+        &copy; <span id="year"></span> Ammara Majeed · Built with HTML, CSS &amp; JavaScript
+      </p>
+      <div class="footer-socials">
+        <a href="https://github.com/xcreator-bot" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.67 5.56.67 11.83c0 5.02 3.25 9.27 7.77 10.77.57.1.78-.25.78-.55v-2.13c-3.16.69-3.83-1.34-3.83-1.34-.52-1.32-1.27-1.67-1.27-1.67-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.25 3.34.96.1-.74.4-1.25.73-1.54-2.52-.29-5.18-1.26-5.18-5.61 0-1.24.44-2.26 1.17-3.05-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.15 1.16.92-.26 1.9-.39 2.88-.39.98 0 1.96.13 2.88.39 2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.79 1.17 1.81 1.17 3.05 0 4.36-2.67 5.32-5.2 5.6.41.36.78 1.06.78 2.13v3.16c0 .31.21.66.79.55 4.51-1.5 7.76-5.75 7.76-10.77C23.33 5.56 18.27.5 12 .5z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/ammara-majeed-2068a421a/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+        </a>
+        <a href="mailto:ammaramajeed.dev@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
