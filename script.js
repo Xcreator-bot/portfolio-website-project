@@ -356,7 +356,7 @@
   // Weather app live demo
   const weatherLink = document.getElementById('weatherLiveLink');
   if (weatherLink) {
-    weatherLink.setAttribute('href', 'https://xcreator-bot.github.io/portfolio-website-project/weather-app.html');
+    weatherLink.setAttribute('href', 'https://xcreator-bot.github.io/portfolio-website/weather-app.html');
   }
 
   // small console hello
